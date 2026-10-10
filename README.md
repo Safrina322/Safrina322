@@ -1,70 +1,59 @@
+# Hi, I'm Safrina Rauf 👋
 
-<h1 align="center"><b>Hi , I'm Safrina Rauf </b><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
-<!--  -->A
-<p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Time+New+Roman&color=cyan&size=25&center=true&vCenter=true&width=600&height=100&lines=Assalamu+Alaikum+Warahmatullah..&hearts;++;Computer+Science+and+Engineering+Student,;University+Of+Moratuwa."></a>
-</p>
+**Computer Science & Engineering Undergraduate | Software Engineering & Full-Stack Development**  
+University of Moratuwa, Sri Lanka
 
+I build web applications across the frontend, backend, and database layers. My work includes REST APIs, authentication and role-based authorization, relational database design, responsive interfaces, and collaborative development. I'm especially interested in building reliable, maintainable software that solves real problems.
 
-<br>
+## Featured Projects
 
+### [SmartStudent — University Resource Management Platform](https://github.com/Safrina322/smart-student-resource-system) · Individual project
+**React · Node.js · Express · MySQL · JWT · Google Gemini**  
+[Live demo](https://smart-student-resource-system.vercel.app)
 
+- Built a full-stack platform for academic resources, student requests, and role-specific workflows.
+- Developed backend APIs, data models, authentication and role-based access control.
+- Integrated AI-powered learning features, including content-based summaries, quizzes, flashcards, and chat.
+- The repository documents its architecture, input validation, database migrations, and deployment setup.
 
-	
-## **About me**
+### [Another Home — Hostel & Boarding Management](https://github.com/another-home-dev) · Team project
+**React · TypeScript · REST APIs**
 
+- Contributed to the hostel administration web dashboard and operations-related backend functionality.
+- Worked on responsive user interfaces and maintenance-management workflows as part of a larger system.
+- See the [web dashboard](https://github.com/another-home-dev/another-home-fronntend) and [operations service](https://github.com/another-home-dev/operations).
 
-<br>
+### [Sri Lanka Disaster Management Platform](https://github.com/AHMEDzayn-ux/Hacklite-Disaster-management) · HackElite 3.0 team project
+**React · Vite · Tailwind CSS · Zustand · Supabase**
 
-- Learning and Exploring in my 3rd semester of CSE
-- Currently learning Front-end Development by Self
+- Contributed to interfaces and workflows for disaster reporting and emergency-response coordination.
+- Integrated application features with shared data and real-time services.
+- See example merged pull requests: [UI improvements](https://github.com/AHMEDzayn-ux/Hacklite-Disaster-management/pull/2) and [currency fix](https://github.com/AHMEDzayn-ux/Hacklite-Disaster-management/pull/3).
 
-<br><br>
+### [BrightBuy — Online Electronics Shopping System](https://github.com/Safrina322/BrightbuyOnlineShoppingSystem) · Team project
+**React · Python · FastAPI · MySQL**
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"><br><br>
+- Helped build an e-commerce application with customer and administrator functionality.
+- Focused on relational database structures and application data for products, orders, users, and delivery.
+- Worked with FastAPI backend services and frontend data integration.
 
-## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width ="25"><b> Skills</b>
-<br>
+## Tech Stack
 
-<p align="center">
+**Languages:** JavaScript, TypeScript, Python, SQL, C++  
+**Frontend:** React, HTML, CSS, Tailwind CSS, Vite  
+**Backend:** Node.js, Express, FastAPI, REST APIs, JWT  
+**Databases:** MySQL, Supabase  
+**Collaboration:** Git, GitHub
 
-- **Languages**:
-    
-    ![C++](https://img.shields.io/badge/C++%20-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-    ![Python](https://img.shields.io/badge/Python%20-%2314354C.svg?style=for-the-badge&logo=python&logoColor=white)
+## Achievement
 
-<br>   
-    
-- **Front-End Development(Have an intermediate front-end development skills)**:
+**MoraXtreme 2025 Finalist** — Mathematics Society, University of Moratuwa.
 
-   ![HTML5](https://img.shields.io/badge/HTML5%20-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-   ![CSS3](https://img.shields.io/badge/CSS%20-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-   ![JavaScript](https://img.shields.io/badge/JavaScript%20-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black)
+## Connect
 
-<br>
-
-
-
-- **Softwares and Tools**:
-
-    ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-    ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-    ![Google](https://img.shields.io/badge/google-%234285F4.svg?style=for-the-badge&logo=google&logoColor=white)
-    ![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-   
-<br>
-
-
-<div align='center'>
-
-## <b>السَّلاَمُ عَلَيْكُمْ وَرَحْمَةُ اللهِ وَبَرَكَاتُهُ...✨</b>
-
-</div>
-<br>
-<br>
-<br>
-<br>
+- [My GitHub repositories](https://github.com/Safrina322?tab=repositories)
+- Contact: [safrinar.23@cse.mrt.ac.lk](mailto:safrinar.23@cse.mrt.ac.lk)
 
 ---
 
-<br>
+*Project descriptions reflect published repositories and the supplied CV. For collaborative work, the links show the wider project; individual contributions should be kept accurate as work evolves.*
